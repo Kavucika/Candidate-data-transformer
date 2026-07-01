@@ -1,0 +1,49 @@
+[
+  {
+    "candidateName": "KAVUCIKA P",
+    "emailAddress": [
+      "kavucikapalanisamy@gmail.com"
+    ],
+    "phoneNumbers": [
+      "+918124961885"
+    ],
+    "years of Experience": null,
+    "workHistory": [
+      {
+        "title": "Digital Transformation Intern Current",
+        "company": "Sri Amuthan Fabrics Tirupur",
+        "start": null,
+        "end": null,
+        "summary": "• Designed and deployed a responsive website with sections for business information, gallery, service locations, contact"
+      },
+      {
+        "title": "Full Stack Developer Intern Dec 2025 – June 2026",
+        "company": "Profitstory.AI Coimbatore",
+        "start": null,
+        "end": null,
+        "summary": "• Worked on real-world data-driven applications, handling large datasets and developing web dashboards utilizing tools"
+      }
+    ],
+    "confidence": 0.88
+  },
+  {
+    "candidateName": "JOHN DOE A",
+    "emailAddress": [
+      "imjohndoea@gmail.com"
+    ],
+    "phoneNumbers": [
+      "+919988776655"
+    ],
+    "years of Experience": null,
+    "workHistory": [
+      {
+        "title": "Computer Support Technician/Intern",
+        "company": "Union Pacific Railroad, Omaha",
+        "start": null,
+        "end": null,
+        "summary": "• Describe a key responsibility or achievement using an action verb."
+      }
+    ],
+    "confidence": 0.84
+  }
+]

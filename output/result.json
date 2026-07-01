@@ -1,0 +1,255 @@
+{
+  "full_name": "JOHN DOE A",
+  "emails": [
+    "imjohndoea@gmail.com"
+  ],
+  "phones": [
+    "+919988776655"
+  ],
+  "location": "Bengaluru",
+  "links": [],
+  "headline": null,
+  "years_experience": "5",
+  "skills": [
+    {
+      "name": "Windows",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "macOS",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "UNIX/Linux",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Python",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Java",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "C",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "C++",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "HTML",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "CSS",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "SQL",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "MS Access",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "PL/SQL",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "MS Word",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Excel",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "PowerPoint",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Outlook",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "MS Project",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Git",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    },
+    {
+      "name": "Docker",
+      "confidence": 0.9,
+      "sources": [
+        "resume"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Computer Support Technician/Intern",
+      "company": "Union Pacific Railroad, Omaha",
+      "start": null,
+      "end": null,
+      "summary": "• Describe a key responsibility or achievement using an action verb."
+    }
+  ],
+  "education": [
+    {
+      "institution": "B.S. in Computer Science 2024",
+      "degree": "Bellevue University, NE",
+      "field": null,
+      "end_year": "2024"
+    },
+    {
+      "institution": "Associate of Applied Science 2027",
+      "degree": "MP Community College, Omaha",
+      "field": null,
+      "end_year": "2027"
+    }
+  ],
+  "confidence": 0.84,
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "csv+resume",
+      "method": "merge"
+    },
+    {
+      "field": "emails",
+      "source": "csv+resume",
+      "method": "merge"
+    },
+    {
+      "field": "phones",
+      "source": "csv+resume",
+      "method": "merge"
+    },
+    {
+      "field": "current_company",
+      "source": "csv",
+      "method": "merge"
+    },
+    {
+      "field": "title",
+      "source": "csv",
+      "method": "merge"
+    },
+    {
+      "field": "location",
+      "source": "csv",
+      "method": "merge"
+    },
+    {
+      "field": "links",
+      "source": "resume",
+      "method": "merge"
+    },
+    {
+      "field": "headline",
+      "source": "resume",
+      "method": "merge"
+    },
+    {
+      "field": "years_experience",
+      "source": "csv",
+      "method": "merge"
+    },
+    {
+      "field": "skills",
+      "source": "resume",
+      "method": "section_parser"
+    },
+    {
+      "field": "experience",
+      "source": "resume",
+      "method": "section_parser"
+    },
+    {
+      "field": "education",
+      "source": "resume",
+      "method": "section_parser"
+    }
+  ]
+}

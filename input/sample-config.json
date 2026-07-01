@@ -1,0 +1,28 @@
+{
+  "fields": [
+    {
+      "path": "candidateName",
+      "from": "full_name",
+      "required": true
+    },
+    {
+      "path": "emailAddress",
+      "from": "emails"
+    },
+    {
+      "path": "phoneNumbers",
+      "from": "phones"
+    },
+    {
+      "path": "years of Experience",
+      "from": "experience_years"
+    },
+    {
+      "path": "workHistory",
+      "from": "experience"
+    }
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "null"
+}

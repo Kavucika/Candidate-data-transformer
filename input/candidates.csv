@@ -1,0 +1,7 @@
+name,email,phone,current_company,title,location,skills,years_experience
+John Doe,imjohndoea@gmail.com,9988776655,Google,Software Engineer,Bengaluru,"Java;Spring Boot;Microservices;Docker;Kubernetes",5
+Alice Johnson,alice.johnson@gmail.com,9988776655,Amazon,Frontend Developer,Hyderabad,"HTML;CSS;JavaScript;React;Redux;TypeScript",4
+Michael Lee,michael.lee@gmail.com,9123456780,Microsoft,Backend Developer,Chennai,"Java;Python;SQL;Node.js;MongoDB",6
+Kavucika P,kavucikapalanisamy@gmail.com,8124961885,Sri Amuthan Fabrics,Developer,Tiruppur,"Java;Python;SQL;Flutter;Flask;TensorFlow;Power BI",1
+David Kumar,david.kumar@gmail.com,9000012345,Infosys,Full Stack Developer,Pune,"JavaScript;React;Node.js;Express;MongoDB;AWS",5
+Harshini S,harshisvc@gmail.com,8122853115,Nitroware,ML Intern,Coimbatore,"Python;Machine Learning;TensorFlow;Pandas;Scikit-learn;Power BI",1
