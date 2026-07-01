@@ -4,6 +4,9 @@ A lightweight Node.js tool to parse candidate CSV and resume PDF input, normaliz
 ## Project Overview
 This project reads candidate data from a CSV file and one or more resume PDF files, extracts and normalizes profile fields, merges resume-derived details with CSV candidates, calculates a confidence score, and generates a JSON output file.
 
+## Demo Video
+[Watch Demo Video](https://drive.google.com/file/d/1QoF2x2wDK_VoTzQN8U4R6o_xnR5ttUTG/view?usp=sharing)
+
 ## Requirements
 - Node.js and npm installed
 - Project dependencies installed with `npm install`
@@ -86,8 +89,3 @@ This version does not include:
 - OCR or non-PDF resume parsing
 - a full automated test suite
 - web UI or REST API endpoint
-
-## Demo Video
-Here is a demo video of end-to-end pipeline run with sample inputs, shows the output , also tested against custom config.
-
-`https://drive.google.com/file/d/1QoF2x2wDK_VoTzQN8U4R6o_xnR5ttUTG/view?usp=sharing`
