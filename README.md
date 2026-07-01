@@ -10,6 +10,9 @@ This project reads candidate data from a CSV file and one or more resume PDF fil
 - Input CSV and resume PDF files available in the `input` folder
 
 ## Installation
+Clone the respository:
+https://github.com/Kavucika/Candidate-data-transformer.git
+
 From the repository root:
 ```bash
 cd candidate-transformer
