@@ -90,4 +90,4 @@ This version does not include:
 ## Demo Video
 Here is a demo video of end-to-end pipeline run with sample inputs, shows the output , also tested against custom config.
 
-`https://drive.google.com/file/d/1wndhTnzjHswtcL707quPBX2j686XCdNB/view?usp=sharing`
+`https://drive.google.com/file/d/1QoF2x2wDK_VoTzQN8U4R6o_xnR5ttUTG/view?usp=sharing`
